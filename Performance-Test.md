@@ -1,10 +1,10 @@
 ### Environment
-A linux virtual machine with 2 cores @2.4ghz
+A linux virtual machine with 2 cores @2.4ghz, all tools were running inside this virtual machine.
 
 iperf3 server and tinyPortMapper command:
 ```
 ./iperf3 -s    # start iperf3 server      
-./tinymapper -l 0.0.0.0:5202 -r127.0.0.1:5201 -t -u
+./tinymapper -l 0.0.0.0:5202 -r127.0.0.1:5201 -t -u    # map 5201(iperf3's default port) to 5202
 ```
 iperf3 version is `3.2-stable`
 ### TCP
