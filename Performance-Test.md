@@ -1,5 +1,5 @@
 ### Environment
-A linux virtual machine with 2 cores@2.4ghz, all tools were running inside this virtual machine.
+A linux virtual machine with 2 cores\@2.4ghz, all tools were running inside this virtual machine.
 
 iperf3 server and tinyPortMapper command:
 ```
