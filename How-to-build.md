@@ -51,8 +51,16 @@ make freebsd
 make cygwin
 ```
 ##### for windows (mingw + msys2)
+###### to build a normal version
 ```
 make mingw
+```
+###### to build the special wepoll verion:
+build and install this special pached libev first: https://github.com/wangyu-/files/files/2119317/libev-mingw-with-wepoll.zip
+
+then run:
+```
+make mingw_wepoll
 ```
 
 # cross build 
