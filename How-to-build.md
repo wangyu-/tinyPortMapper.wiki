@@ -50,7 +50,7 @@ make freebsd
 ```
 make cygwin
 ```
-##### for windows (mingw + msys2)
+##### for windows (mingw-w64/mingw-w32 + msys2)
 ###### to build a normal version
 ```
 make mingw
