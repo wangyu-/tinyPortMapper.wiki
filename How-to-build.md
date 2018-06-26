@@ -26,7 +26,11 @@ ln -s /usr/local/bin/g++49 /usr/local/g++
 
 install `cygwin + gcc` or `msys2+mingw-w32/mingw-w64` .
 
-It cant be done in a single command, so you have to use google for help.
+It cant be done in a single command, so you have to use google for help. 
+
+###### note
+
+Install `mingw-w32/mingw-w64 compiler` inside `cywin` is also supposed to work, but it is not tested.
 
 ### get the code
 ```
