@@ -60,7 +60,7 @@ make cygwin
 make mingw
 ```
 ###### to build the special wepoll verion:
-build and install this special pached libev first: https://github.com/wangyu-/files/files/2119317/libev-mingw-with-wepoll.zip (this file was from [here](https://github.com/shadowsocks/libev), with a little modification)
+build and install this special pached libev first: https://github.com/wangyu-/files/files/2119317/libev-mingw-with-wepoll.zip (this file was from [here](https://github.com/shadowsocks/libev), with a few modifications)
 
 then run:
 ```
