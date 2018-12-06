@@ -20,7 +20,7 @@ brew install gcc
 
 ```
 pkg install lang/gcc49
-ln -s /usr/local/bin/g++49 /usr/local/g++
+ln -s /usr/local/bin/g++49 /usr/local/bin/g++
 ```
 ##### for windows
 
