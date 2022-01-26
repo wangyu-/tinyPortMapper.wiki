@@ -105,7 +105,7 @@ run `make cross`，the just generated `tinymapper_cross` is the binary,compile d
 
 3. download toolchains from https://github.com/wangyu-/files/releases/tag/toolchains_backup, and extract them to the right position (according to the makefile)
 
-4. if you want to build windows binary as well, install `i686-w64-mingw32-g++-posix` (on ubuntu it can be done by just `apt install mingw-w64`)
+4. if you want to build windows binary as well, install `i686-w64-mingw32-g++-posix` (on ubuntu 18/20 it can be done by just `apt install mingw-w64`)
 
 5. if you want to build mac binary as well, install https://github.com/tpoechtrager/osxcross (as known as `o64-clang++` in the makefile)
 
