@@ -67,7 +67,7 @@ then run:
 make mingw_wepoll
 ```
 
-# cross build 
+# cross build for specific target
 
 Currently, only targets for linux cross build are provided. If you want to cross build for windows/mac/bsd, you have to take a look at the makefile and help yourself.
 
@@ -96,3 +96,17 @@ cc_cross=/home/wangyu/Desktop/OpenWrt-SDK-15.05-ar71xx-generic_gcc-4.8-linaro_uC
 run `make cross`，the just generated `tinymapper_cross` is the binary,compile done. copy it to your router to run.
 
 `make cross` generates non-static binary. If you have any problem on running it,try to compile a static binary by using `make cross2` or `make cross3`.If your toolchain supports static compiling, usually one of them will succeed. The generated file is still named `tinymapper_cross`.
+
+# Build a full release (include all binaries supported in the makefile)
+
+1. make sure your linux is amd64 version
+
+2. clone the repo
+
+3. download toolchains from https://github.com/wangyu-/files/releases/tag/toolchains_backup, and extract them to the right position (according to the makefile)
+
+4. if you want to build windows binary as well, install `i686-w64-mingw32-g++-posix` 
+
+5. if you want to build mac binary as well, install https://github.com/tpoechtrager/osxcross (as known as `o64-clang++` in the makefile)
+
+6. run `make release`
